@@ -27,10 +27,10 @@ Progress is saved in the browser's `localStorage` under the key
 
 ## On your phone
 
-The commands above only serve this PC. The recommended way to use it on a
-phone is **GitHub Pages** (free static hosting from this repository):
-repo **Settings → Pages → Deploy from a branch → `main` / root**, then open
-`https://<user>.github.io/English_word/` on the phone and "Add to Home screen".
+The app is deployed on **Vercel**, linked to this GitHub repository:
+<https://english-word-gamma.vercel.app/>. Every push to `main` redeploys
+automatically (no build step; `.vercelignore` keeps `.claude/` and `tests/`
+off the public site). On the phone, open the link and "Add to Home screen".
 
 Progress is stored **per browser** (`localStorage`): the phone and the PC do
 not share progress unless you plug in a server-side storage adapter (below).
