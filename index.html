@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f1">
+  <title>לקסיקון — אנגלית לדוברי עברית</title>
+  <meta name="description" content="אוצר מילים באנגלית לדוברי עברית: כרטיסים חכמים, חזרה מרווחת וצירופים.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b5bdb'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='18' fill='white' text-anchor='middle'%3EAa%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">דלג לתוכן</a>
+  <header class="topbar">
+    <a class="brand" href="#/dashboard" aria-label="לקסיקון — לבית">
+      <span class="brand-mark" dir="ltr" lang="en">Aa</span>
+      <span class="brand-name">לקסיקון</span>
+    </a>
+    <nav id="nav" class="nav" aria-label="ניווט ראשי"></nav>
+    <div class="topbar-end">
+      <span id="streak" class="streak-pill"></span>
+      <button id="theme-btn" class="icon-btn" type="button" aria-label="מצב כהה"></button>
+    </div>
+  </header>
+
+  <main id="main" class="main" tabindex="-1"></main>
+
+  <!-- Order matters: helpers -> config -> core -> content -> data -> UI -> screens -> shell -->
+  <script src="js/util.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/srs.js"></script>
+  <script src="js/content/packs.js"></script>
+  <script src="js/content/exercises.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/tts.js"></script>
+  <script src="js/enrich.js"></script>
+  <script src="js/ui/components.js"></script>
+  <script src="js/study.js"></script>
+  <script src="js/screens/dashboard.js"></script>
+  <script src="js/screens/review.js"></script>
+  <script src="js/screens/practice.js"></script>
+  <script src="js/screens/lexicon.js"></script>
+  <script src="js/screens/packs.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
