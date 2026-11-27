@@ -24,13 +24,13 @@
     };
   }
 
-  /* Example of a remote adapter (not used by default):
+  // Example remote adapter (not used by default; see README).
   function RestAdapter(baseUrl) {
     return {
       async load() { const r = await fetch(baseUrl + '/state'); return r.ok ? r.json() : null; },
       async save(state) { await fetch(baseUrl + '/state', { method: 'PUT', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(state) }); },
     };
-  } */
+  }
 
   function defaultState() {
     return {
